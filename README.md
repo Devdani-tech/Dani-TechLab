@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <h1 align="center">Mohie Daniel</h1>
 <p align="center">
-  <b>Frontend Developer • UI/UX Designer • Creative Builder</b>
+  <b>Full-Stack Engineer • UI/UX Designer • Creative Builder</b>
 </p>
 
 <p align="center">
